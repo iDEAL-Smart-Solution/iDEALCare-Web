@@ -311,7 +311,7 @@ export default function SubscriptionPage() {
                 </div>
                 <div className="subscription-details-item">
                   <dt>Clinic Domain</dt>
-                  <dd>{tenant?.domain || (tenant?.tenant_id ? `${tenant.tenant_id}.idealcare.ng` : 'tejuspecialisthospital.idealcare.ng')}</dd>
+                  <dd>{tenant?.domain || (tenant?.tenant_id ? `${tenant.tenant_id}.idealsmartsolutions.com` : 'tejuspecialisthospital.idealsmartsolutions.com')}</dd>
                 </div>
                 <div className="subscription-details-item">
                   <dt>Account Role</dt>

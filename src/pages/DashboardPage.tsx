@@ -85,7 +85,7 @@ export default function DashboardPage() {
               {role === 'owner' ? 'Owner Command' : 'Admin Workspace'}
             </span>
             <span className="owner-dashboard__facility-name">
-              {clinicInfo.tenantName || tenant?.tenantName} · {clinicInfo.domain || `${tenant?.tenant_id}.idealcare.ng`}
+              {clinicInfo.tenantName || tenant?.tenantName} · {clinicInfo.domain || `${tenant?.tenant_id}.idealsmartsolutions.com`}
             </span>
           </div>
           <h1 className="owner-dashboard__heading">
